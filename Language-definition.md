@@ -10,3 +10,4 @@ Some properties:
  - Variables are inmutable because once djurr creates it he doesn't come back to change it
  - Variable names should be lowercase because they are a lesser being than the djurr
 
+#  "DJURR YOU MUST HAVE, my young djurrawang"
