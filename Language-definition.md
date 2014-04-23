@@ -10,7 +10,7 @@ Some properties:
  - Variables are inmutable because once djurr creates it he doesn't come back to change it
  - Variable names should be lowercase because they are a lesser being than the djurr
  - The god object "Djurr" is inmutable and can only be copied because the original djurr is perfect as it is.
- - Djurr can't be forked because Djurr doesn't want to be forked with.
+ - Djurr can be forked because you don't fork with Djurr.
 
 # "DJURR YOU MUST HAVE, my young djurrawang"
 The language has the following features:
