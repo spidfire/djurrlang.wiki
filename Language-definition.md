@@ -9,5 +9,9 @@ Like the creation of an object/variabele:
 Some properties:
  - Variables are inmutable because once djurr creates it he doesn't come back to change it
  - Variable names should be lowercase because they are a lesser being than the djurr
+ - The god object "Djurr" is inmutable and can only be copied because the original djurr is perfect as it is.
 
 # "DJURR YOU MUST HAVE, my young djurrawang"
+The language has the following features:
+ - Base 7 integration
+ - NaN
