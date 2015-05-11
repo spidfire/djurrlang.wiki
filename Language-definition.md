@@ -15,5 +15,6 @@ Some properties:
 # "DJURR YOU MUST HAVE, my young djurrawang"
 The language has the following features:
  - Base 7 integration
+ - 12.5 hex notation(last bit is reserved for a 0,5)
  - Djurr can't be completed before it [djurrr](http://nl.urbandictionary.com/define.php?term=djurrr)
  - NaN
